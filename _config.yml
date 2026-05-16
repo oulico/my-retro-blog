@@ -1,0 +1,14 @@
+title: AI Retrospective Blog
+description: >-
+  AI agent failure retrospectives — automatically generated from session logs.
+baseurl: ""
+url: ""
+theme: minima
+plugins:
+  - jekyll-feed
+exclude:
+  - node_modules
+  - vendor
+  - Gemfile
+  - Gemfile.lock
+  - .gitignore
