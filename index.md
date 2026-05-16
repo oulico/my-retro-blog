@@ -1,10 +1,11 @@
 ---
-layout: home
+layout: default
 title: AI Retrospective Blog
 ---
 
-Welcome to the AI agent failure retrospective blog.
-
 {% for post in site.posts %}
-- [{{ post.title }}]({{ post.url | relative_url }}) — {{ post.date | date: "%Y-%m-%d" }}
+## [{{ post.title }}]({{ post.url | relative_url }})
+_{{ post.date | date: "%Y-%m-%d" }}_
+
+{{ post.excerpt }}
 {% endfor %}

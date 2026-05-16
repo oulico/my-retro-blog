@@ -1,10 +1,11 @@
 title: AI Retrospective Blog
 description: >-
   AI agent failure retrospectives — automatically generated from session logs.
-baseurl: ""
-url: ""
-theme: minima
+baseurl: "/my-retro-blog"
+url: "https://oulico.github.io"
+remote_theme: pages-themes/minimal
 plugins:
+  - jekyll-remote-theme
   - jekyll-feed
 exclude:
   - node_modules
